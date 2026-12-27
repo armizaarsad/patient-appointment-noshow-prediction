@@ -1,0 +1,5 @@
+Actual,Predicted,Category,Count
+Attended,Attended,TN,10772
+Attended,No-show,FP,6790
+No-show,Attended,FN,1277
+No-show,No-show,TP,3241
