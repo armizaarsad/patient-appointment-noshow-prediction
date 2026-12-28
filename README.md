@@ -51,6 +51,25 @@ https://www.kaggle.com/datasets/joniarroba/noshowappointments
 
 - 0 — Attended
 - 1 — No-show
+  
+### Model Training and Evaluation
+The complete machine learning workflow is documented in noshow_model_training.ipynb, including:
+
+Data cleaning and preprocessing
+
+Feature engineering
+
+Patient-level train-test splitting
+
+Decision Tree model training
+
+Model performance evaluation
+
+Threshold sensitivity analysis
+
+Model export for Streamlit deployment
+
+The notebook is provided to support transparency and reproducibility.
 
 ## 5. Model Performance
 
@@ -150,7 +169,7 @@ This application is an academic proof of concept based on historical Brazilian a
 
 ## 12. AI Usage Disclosure
 
-ChatGPT was used to assist with project planning, code adaptation, troubleshooting, user interface development and documentation. Model evaluation results were reproduced in Google Colab, and the application was tested by the project author.
+ChatGPT and Claude was used to assist with project planning, code adaptation, troubleshooting, user interface development and documentation. Model evaluation results were reproduced in Google Colab, and the application was tested by the project author.
 
 ## 13. Author
 
