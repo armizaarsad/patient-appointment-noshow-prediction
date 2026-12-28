@@ -73,23 +73,31 @@ The model demonstrates modest discrimination between attended and missed appoint
 - At the selected threshold, the model identified 71.74% of actual no-show appointments.
 - Model predictions support follow-up prioritisation rather than automatic appointment cancellation.
 
+
 ## 7. Streamlit Application
 
-The deployed application provides two main modules:
+The deployed application provides three main modules:
 
-### Appointment Prediction
-
+### Individual Appointment Prediction
 - Interactive appointment information input
 - Estimated no-show probability
 - Follow-up priority recommendation
 
-### Model Performance
+### Batch Appointment Prediction
+- Downloadable CSV input template
+- Reproducible sample of 100 synthetic appointments
+- CSV upload and input validation
+- Prioritised appointment follow-up worklist
+- Interactive threshold simulator for workload planning
+- Downloadable prediction results
 
+### Model Performance
 - Model evaluation metrics
 - Feature importance
 - Confusion matrix
 - ROC curve
-- Model information
+- Threshold sensitivity analysis
+- Model information and deployment limitations
 
 **Live Application:**
 
