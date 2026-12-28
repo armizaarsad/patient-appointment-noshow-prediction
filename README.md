@@ -53,24 +53,19 @@ https://www.kaggle.com/datasets/joniarroba/noshowappointments
 - 1 — No-show
   
 ### Model Training and Evaluation
-The complete machine learning workflow is documented in noshow_model_training.ipynb, including:
 
-Data cleaning and preprocessing
+The complete machine learning workflow is documented in
+[Model Training Notebook](MAXD5213_Individual_Project_NoShow_Prediction.ipynb), including:
 
-Feature engineering
-
-Patient-level train-test splitting
-
-Decision Tree model training
-
-Model performance evaluation
-
-Threshold sensitivity analysis
-
-Model export for Streamlit deployment
+- Data cleaning and preprocessing
+- Feature engineering
+- Patient-level train-test splitting
+- Decision Tree model training
+- Model performance evaluation
+- Threshold sensitivity analysis
+- Model export for Streamlit deployment
 
 The notebook is provided to support transparency and reproducibility.
-
 ## 5. Model Performance
 
 The following results were obtained from the held-out test dataset using a classification threshold of 0.25.
@@ -139,6 +134,7 @@ https://patient-appointment-noshow-prediction.streamlit.app/
 ```text
 patient-appointment-noshow-prediction/
 ├── README.md
+├── MAXD5213_Individual_Project_NoShow_Prediction.ipynb
 └── noshow_project_files/
     ├── app.py
     ├── requirements.txt
@@ -146,7 +142,8 @@ patient-appointment-noshow-prediction/
     ├── model_metrics.csv
     ├── confusion_matrix.csv
     ├── feature_importance.csv
-    └── roc_curve.csv
+    ├── roc_curve.csv
+    └── threshold_sensitivity.csv
 ```
 
 ## 10. Running the Application Locally
