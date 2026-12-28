@@ -169,7 +169,7 @@ This application is an academic proof of concept based on historical Brazilian a
 
 ## 12. AI Usage Disclosure
 
-ChatGPT and Claude was used to assist with project planning, code adaptation, troubleshooting, user interface development and documentation. Model evaluation results were reproduced in Google Colab, and the application was tested by the project author.
+ChatGPT and Claude were used to assist with project planning, code adaptation, troubleshooting, user interface development and documentation. Model evaluation results were reproduced in Google Colab, and the application was tested by the project author.
 
 ## 13. Author
 
